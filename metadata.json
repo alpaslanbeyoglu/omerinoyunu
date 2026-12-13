@@ -1,0 +1,6 @@
+{
+  "name": "Çatı Parkuru",
+  "description": "Kolay, orta ve zor zorluk modlarına sahip tempolu 2D çatı parkur oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

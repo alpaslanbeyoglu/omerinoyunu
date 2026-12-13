@@ -1,0 +1,9 @@
+{
+  "appId": "com.catiparkuru.parkour3d",
+  "appName": "Çatı Parkuru 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
