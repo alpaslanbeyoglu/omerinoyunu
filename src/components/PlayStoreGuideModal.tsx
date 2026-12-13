@@ -10,7 +10,7 @@ export const PlayStoreGuideModal: React.FC<PlayStoreGuideModalProps> = ({ onClos
 
   const manifestUrl =
     typeof window !== 'undefined'
-      ? `${window.location.origin}/manifest.webmanifest`
+      ? new URL('manifest.webmanifest', window.location.href).href
       : 'https://uygulama-adresiniz.com/manifest.webmanifest';
 
   const capacitorApkCmd = `npm install @capacitor/core @capacitor/cli @capacitor/android && npm run build && npx cap add android && npx cap sync android && cd android && ./gradlew assembleDebug`;
